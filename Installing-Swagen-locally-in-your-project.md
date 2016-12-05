@@ -1,4 +1,3 @@
-# Installing Swagen locally in your project
 If you prefer not have any global dependencies, you can install Swagen locally into your project.
 
 ```sh
