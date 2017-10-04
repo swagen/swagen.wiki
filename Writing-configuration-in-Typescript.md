@@ -11,6 +11,7 @@ myApi.debug.definition = './my-api.definition.json';
 myApi.filters = {
     service: (name, details) => !name.match(/^api(\w+)$/i)
 };
+myApi.options.generation.generateInterfaces = true;
 
 export = swagenConfig;
 ```
