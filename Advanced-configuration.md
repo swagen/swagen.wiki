@@ -3,7 +3,7 @@ Some aspects of Swagen's configuration can only be set through code. To do this,
 ## General concept
 ```javascript
 // Load the existing configuration from swagen.config.json
-const swagenConfig = require('./swagen.config.js);
+const swagenConfig = require('./swagen.config.js');
 
 // Load a specific profile from the configuration file
 const myApi = swagenConfig['my-api'];
