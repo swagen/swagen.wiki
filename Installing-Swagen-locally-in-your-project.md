@@ -5,10 +5,12 @@ If you prefer not have any global dependencies, you can install Swagen locally i
 npm install --save-dev swagen
 
 # Install the required generator
-npm install --save-dev swagen-ng1-http
+npm install --save-dev swagen-angular
 ```
 
-In your `package.json` file, add the following script:
+In your `package.json` file, add a script entry to run the `swagen` command.
+
+Example:
 ```json
 "scripts": {
   ...
@@ -16,7 +18,7 @@ In your `package.json` file, add the following script:
 }
 ```
 
-Execute Swagen by running the following command:
+Execute Swagen by running the following command. Ensure you have a configuration file in the same directory.
 ```sh
 npm run swagger
 ```
