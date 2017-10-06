@@ -3,6 +3,8 @@
 * [[Command-line reference|Command-line-reference]]
 * Generators
     * [[Writing a generator package|Writing-a-generator-package]] [TBD]
+    * Creating creating a test harness [TBD]
+    * Writing generators in Typescript [TBD]
     * [[Writing local generators|Writing-local-generators]] [TBD]
 * Configuration
     * [[Swagen configuration schema and general options|Swagen-configuration-schema-and-general-options]] [TBD]
