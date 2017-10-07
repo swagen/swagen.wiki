@@ -6,6 +6,7 @@
     * Creating creating a test harness [TBD]
     * Writing generators in Typescript [TBD]
     * [[Writing local generators|Writing-local-generators]] [TBD]
+    * Language helpers [TBD]
 * Configuration
     * [[Swagen configuration schema and general options|Swagen-configuration-schema-and-general-options]] [TBD]
     * [[Advance configuration|Advanced-configuration]]
