@@ -22,10 +22,20 @@ Mandatory properties are shown in bold.
 |`validateProfile`|`Function`|Function to validate the generator-specific configuration.<br>If a function is not provided, Swagen will assume that the configuration is valid.<br>More details below.|
 |**`generate`**|`Function`|Function to generate the output based on the Swagger definition and configuration.<br>More details below.|
 
-Samples:
+Sample code from existing generators:
+
 [Angular 2+ generator for Typescript](https://github.com/swagen/swagen-angular/blob/master/lib/ng-typescript/index.js)
 
 [Empty ASP.NET Web API controllers (C#)](https://github.com/swagen/swagen-dotnet-webapi/blob/master/src/webapi-fx/index.ts)
 
 ### `generate` function
+TBD
+
+### `validateProfile` function
+TBD
+
+### `buildProfile` function
+TBD
+
+### `defaultTransforms` object
 TBD
