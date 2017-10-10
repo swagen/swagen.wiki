@@ -24,6 +24,7 @@ Mandatory properties are shown in bold.
 
 Samples:
 [Angular 2+ generator for Typescript](https://github.com/swagen/swagen-angular/blob/master/lib/ng-typescript/index.js)
+
 [Empty ASP.NET Web API controllers (C#)](https://github.com/swagen/swagen-dotnet-webapi/blob/master/src/webapi-fx/index.ts)
 
 ### `generate` function
