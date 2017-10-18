@@ -8,7 +8,7 @@
     * [[Writing local generators|Writing-local-generators]] [TBD]
     * Language helpers [TBD]
 * Configuration
-    * [[Swagen configuration schema and general options|Swagen-configuration-schema-and-general-options]] [TBD]
+    * [[Swagen configuration schema and general options|Swagen-configuration-general-options]] [TBD]
     * [[Advance configuration|Advanced-configuration]]
     * [[Writing configuration in Typescript instead of JavaScript|Writing-configuration-in-Typescript]]
 * Other topics
