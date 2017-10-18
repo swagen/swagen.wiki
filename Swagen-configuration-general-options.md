@@ -1,7 +1,5 @@
 Every Swagen configuration profile has the following properties:
 
-[Transforms](#transforms)
-
 | Property | Description |
 |----------|-------------|
 |`generator`| _`String`_ Name of the generator package. The `swagen-` prefix can be omitted.|
