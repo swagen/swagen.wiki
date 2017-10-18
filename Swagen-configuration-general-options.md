@@ -1,6 +1,5 @@
 Every Swagen configuration profile has the following properties:
 
-[[Transforms|#transforms]]
 [Transforms](#transforms)
 
 | Property | Description |
@@ -10,7 +9,12 @@ Every Swagen configuration profile has the following properties:
 |`url`|_`String` (Mandatory if `file` is not specified)_ URL to retrieve the Swagger JSON from.|
 |`file`|_`String`(Mandatory if `url` is not specified)_ Absolute or relative path to the file to load the Swagger JSON from.|
 |`output`|_`String`_ Absolute or relative path to the file to save the generated code to.<br>The file does not need to exist.|
-|`skip`|_`Boolean` (Optional)_ If true, the profile is skipped during code generation.|
+|`skip`|_`Boolean` (Optional)_ If true, the profile is skipped during code generation. _Default: false_|
+|[`filters`](#filters)|_`Object` (Optional)_ Custom functions used to ignore services and models from generation.|
+|[`transforms`](#transforms)|_`Object`_ Transforms names (service, operations, parameters, models and properties)|
+
+## Filters
+TBD
 
 ## Transforms
 TBD
