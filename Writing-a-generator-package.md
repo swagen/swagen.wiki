@@ -24,9 +24,9 @@ Mandatory properties are shown in bold.
 
 Sample code from existing generators:
 
-[Angular 2+ generator for Typescript](https://github.com/swagen/swagen-angular/blob/master/lib/ng-typescript/index.js)
+[Angular 2+ generator for Typescript](https://github.com/swagen/swagen-angular/blob/master/lib/ng-typescript/index.js) - Written in JavaScript
 
-[Empty ASP.NET Web API controllers (C#)](https://github.com/swagen/swagen-dotnet-webapi/blob/master/src/webapi-fx/index.ts)
+[Empty ASP.NET Web API controllers (C#)](https://github.com/swagen/swagen-dotnet-webapi/blob/master/src/webapi-fx/index.ts) - Written in Typescript
 
 ### `generate` function
 TBD
