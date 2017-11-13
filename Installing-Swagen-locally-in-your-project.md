@@ -8,9 +8,18 @@ npm install --save-dev swagen
 npm install --save-dev swagen-angular
 ```
 
-In your `package.json` file, add a script entry to run the `swagen` command.
+To run CLI commands, you will need to use the path to the Swagen executable under your `node_modules` folder.
+```sh
+# Create a configuration file
+node_modules/.bin/swagen init
 
-Example:
+# Generate code
+node_modules/.bin/swagen
+```
+
+For commonly used commands, add a `script` entry in your `package.json` file.
+
+For example, this code adds a `script` entry to generate the code
 ```json
 "scripts": {
   ...
