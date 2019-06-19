@@ -6,7 +6,7 @@ To do this, you will need to create a `swagen.config.js` file in the same direct
 The general structure of the `swagen.config.js` file is shown below:
 ```javascript
 // Load the existing configuration from swagen.config.json
-const swagenConfig = require('./swagen.config.js');
+const swagenConfig = require('./swagen.config.json');
 
 // Load a specific profile from the configuration file
 const myApi = swagenConfig['my-api'];
